@@ -1,0 +1,106 @@
+/* Fundo da página */
+body{
+    background-color: #FFFDF5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    background: linear-gradient(90deg, #6F42C1, #8E5BE8) !important;
+}
+
+/* Hero */
+header{
+    background-color: #FFF4B3;
+    border-radius: 20px;
+    margin: 30px 0;
+    padding: 70px 20px;
+}
+
+header h1{
+    color: #6F42C1;
+    font-weight: bold;
+}
+
+header p{
+    color: #5A32A3;
+}
+
+/* Botões */
+.btn-primary{
+    background-color: #6F42C1;
+    border-color: #6F42C1;
+}
+
+.btn-primary:hover{
+    background-color: #5A32A3;
+    border-color: #5A32A3;
+}
+
+.btn-outline-primary{
+    color: #6F42C1;
+    border-color: #6F42C1;
+}
+
+.btn-outline-primary:hover{
+    background-color: #6F42C1;
+    color: white;
+}
+
+/* Cards */
+.card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(111,66,193,0.2);
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(111,66,193,0.35);
+}
+
+.card img{
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title{
+    color: #6F42C1;
+    font-weight: bold;
+}
+
+/* Alertas */
+.alert{
+    border-radius: 12px;
+}
+
+/* Títulos */
+h2{
+    color: #6F42C1;
+    font-weight: bold;
+}
+
+/* Badge */
+.badge{
+    background-color: #FFE066 !important;
+    color: #5A32A3;
+    padding: 10px 15px;
+}
+
+/* Barra de progresso */
+.progress{
+    height: 25px;
+    border-radius: 20px;
+}
+
+.progress-bar{
+    background-color: #6F42C1;
+}
+
+/* Espaçamento */
+section{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}

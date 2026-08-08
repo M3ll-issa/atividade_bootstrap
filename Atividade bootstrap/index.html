@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Store</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">Tech Store</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Início</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Produtos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Promoções</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contato</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<div class="container">
+
+    <!-- Hero -->
+    <header class="text-center py-5">
+
+        <h1>Bem-vindo à Tech Store</h1>
+
+        <p class="lead">
+            Os melhores produtos de informática.<br>
+            Desenvolvido por: Melissa Veiga e Juan Correa.
+        </p>
+
+        <button class="btn btn-primary me-2">
+            Comprar Agora
+        </button>
+
+        <button class="btn btn-outline-primary">
+            Saiba Mais
+        </button>
+
+    </header>
+
+    <!-- Alertas -->
+    <section class="mb-5">
+
+        <div class="alert alert-success">
+            Produto cadastrado com sucesso.
+        </div>
+
+        <div class="alert alert-info">
+            Novas ofertas disponíveis.
+        </div>
+
+        <div class="alert alert-warning">
+            Últimas unidades em estoque.
+        </div>
+
+        <div class="alert alert-danger">
+            Produto indisponível.
+        </div>
+
+    </section>
+
+    <!-- Botões -->
+    <section class="mb-5">
+
+        <h2 class="mb-3">Botões Bootstrap</h2>
+
+        <div class="d-flex flex-wrap gap-2">
+
+            <button class="btn btn-primary">Primary</button>
+
+            <button class="btn btn-secondary">Secondary</button>
+
+            <button class="btn btn-success">Success</button>
+
+            <button class="btn btn-danger">Danger</button>
+
+            <button class="btn btn-warning">Warning</button>
+
+            <button class="btn btn-info">Info</button>
+
+            <button class="btn btn-dark">Dark</button>
+
+            <button class="btn btn-outline-primary">
+                Outline Primary
+            </button>
+
+            <button class="btn btn-outline-success">
+                Outline Success
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Cards -->
+    <section class="mb-5">
+
+        <h2 class="text-center mb-4">Produtos</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="imagens/D_NQ_NP_2X_779657-MLA112045545304_062026-F.png" class="card-img-top">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Notebook Gamer
+                        </h5>
+
+                        <p class="card-text">
+                            Alto desempenho para jogos e trabalho.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            Ver Produto
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="imagens/D_NQ_NP_2X_780963-MLB113796325934_072026-F-mouse-gamer-para-jogo-3200-dpi-optico-com-luzes-led-rgb-usb.png" class="card-img-top">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Mouse Gamer
+                        </h5>
+
+                        <p class="card-text">
+                            Precisão e conforto para todas as partidas.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            Ver Produto
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="imagens/D_NQ_NP_2X_862421-MLA99475854852_112025-F.png" class="card-img-top">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Monitor 27"
+                        </h5>
+
+                        <p class="card-text">
+                            Imagens nítidas com alta resolução.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            Ver Produto
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DESAFIO -->
+
+    <section class="mb-5">
+
+        <h2>Ofertas</h2>
+
+        <span class="badge bg-danger fs-6">
+            Promoção da Semana
+        </span>
+
+        <div class="progress mt-3">
+
+            <div class="progress-bar progress-bar-striped progress-bar-animated"
+                 style="width:75%">
+                75%
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
